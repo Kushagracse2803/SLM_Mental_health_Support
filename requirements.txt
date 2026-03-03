@@ -1,0 +1,21 @@
+# Web Interface
+streamlit
+
+# Model Loading & Fine-Tuning Libraries
+transformers>=4.43.0
+peft
+accelerate
+bitsandbytes
+
+# Data Handling
+pandas
+datasets
+
+# Core Engine (Make sure to match your local CUDA version)
+torch
+torchvision
+torchaudio
+
+# Utilities
+sentencepiece
+protobuf
